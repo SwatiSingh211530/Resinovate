@@ -103,16 +103,16 @@ export default function HeroCarousel() {
       ))}
 
       {/* Navigation Dots */}
-      <div className="absolute bottom-4 sm:bottom-8 left-0 right-0 z-20 flex justify-center gap-3">
+      <div className="absolute bottom-4 sm:bottom-8 left-0 right-0 z-20 flex justify-center gap-2 sm:gap-2.5">
         {slides.map((_, i) => (
           <button
             key={i}
             type="button"
             onClick={() => go(i)}
-            className={`transition-all duration-300 rounded-full touch-target flex items-center justify-center ${
+            className={`w-2 h-2 rounded-full transition-all duration-300 ${
               i === current 
-                ? 'bg-white opacity-90 w-2 h-2' 
-                : 'bg-white opacity-40 hover:opacity-60 w-2 h-2'
+                ? 'bg-white opacity-100 scale-110' 
+                : 'bg-white/40 opacity-70 hover:opacity-100 hover:bg-white/60'
             }`}
             aria-label={`Go to slide ${i + 1}`}
           />
